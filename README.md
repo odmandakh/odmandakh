@@ -1,8 +1,10 @@
-# Dom
+# Hello world!
 
 Experienced Backend Engineer
 
 Building reliable systems, learning continuously, and sharing what I discover.
+
+[🌐 Portfolio](https://odmandakh.dev) · [💼 LinkedIn](https://www.linkedin.com/in/odmandakh)
 
 ## Focus
 
