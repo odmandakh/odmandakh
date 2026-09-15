@@ -34,8 +34,8 @@ Building reliable systems, learning continuously, and sharing what I discover.
 
 ## Current Projects
 
-- 🚧 [Odmandakh OS](https://github.com/odmandakh/portfolio)
-- 🚧 One Project Per Month Challenge
+- 🚧 [Digital HR](https://github.com/odmandakh/digital-hr)
+- 🚧 [Pause Please](https://github.com/odmandakh/pause-please)
 
 ## Currently Learning
 
