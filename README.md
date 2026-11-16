@@ -1,6 +1,6 @@
 # Hello world!
 
-Experienced Backend Engineer
+Software Engineer
 
 Building reliable systems, learning continuously, and sharing what I discover.
 
